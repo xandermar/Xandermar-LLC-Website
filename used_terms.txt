@@ -71,3 +71,4 @@ Lazy Loading
 Source Plugin
 Caching
 Page Speed
+Drupal 10
