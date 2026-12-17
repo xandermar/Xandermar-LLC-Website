@@ -34,7 +34,7 @@ faqs:
 			<h2 class="h4 mb-3">Send a Message</h2>
 			<p class="small mb-4">Use this form for project inquiries, support questions, or to request a quote.</p>
 
-			<form class="row g-3" action="https://formsubmit.co/{{ site.email_hash }}" method="POST">
+			<form class="row g-3" action="https://scripts.xdm.io/xandermar.php" method="POST">
 				<input type="hidden" name="_subject" value="New contact request from xandermar.com">
 				<input type="hidden" name="_captcha" value="false">
 				<input type="hidden" name="_template" value="table">
